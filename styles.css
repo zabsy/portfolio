@@ -386,18 +386,13 @@ a:hover { color: var(--accent); text-decoration-color: currentColor; }
 /* ---------- landing ---------- */
 .now {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 0.25rem 0;
   list-style: none;
   margin: 0 0 2rem;
   padding: 0;
   font-size: 1.15rem;
   color: var(--ink-soft);
-}
-.now li + li::before {
-  content: "·";
-  margin: 0 0.7rem;
-  color: var(--ink-faint);
 }
 .now .at { color: var(--accent); margin: 0 0.1em; }
 .now a { color: var(--ink); }
@@ -447,6 +442,5 @@ a:hover { color: var(--accent); text-decoration-color: currentColor; }
   .shot { height: 15rem; }
   .skills { grid-template-columns: 1fr; gap: 0.2rem; }
   .skills dd { margin-bottom: 0.9rem; }
-  .now { font-size: 1.05rem; flex-direction: column; }
-  .now li + li::before { content: none; }
+  .now { font-size: 1.05rem; }
 }
